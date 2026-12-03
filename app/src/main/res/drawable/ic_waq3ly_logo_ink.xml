@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Outer Identity / Authenticity Shield Ring -->
+    <path
+        android:pathData="M64,12 C88,12 110,28 110,58 C110,92 78,114 64,118 C50,114 18,92 18,58 C18,28 40,12 64,12 Z"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="18"
+                android:startY="12"
+                android:endX="110"
+                android:endY="118"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8"/>
+                <item android:offset="0.5" android:color="#2563EB"/>
+                <item android:offset="1.0" android:color="#10B981"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Flowing Handwritten Signature Stroke (Arabic Waw & flourish) -->
+    <path
+        android:pathData="M32,66 C36,54 44,48 52,50 C58,52 60,60 56,68 C50,78 38,76 34,70 C30,64 36,46 54,42 C70,38 82,52 74,68 C68,78 54,82 46,80 C36,78 40,68 48,66 C56,64 68,68 76,64"
+        android:strokeColor="#14213D"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Sharp Verification Checkmark flourishing out of signature stroke -->
+    <path
+        android:pathData="M56,74 L70,88 L96,48"
+        android:strokeWidth="5.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="56"
+                android:startY="88"
+                android:endX="96"
+                android:endY="48"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#34D399"/>
+                <item android:offset="1.0" android:color="#10B981"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Authenticity Dot (Dot of Qaf / Identity badge) -->
+    <path
+        android:pathData="M78,34 A3.5,3.5 0 1,0 78,41 A3.5,3.5 0 1,0 78,34 Z"
+        android:fillColor="#38BDF8" />
+</vector>

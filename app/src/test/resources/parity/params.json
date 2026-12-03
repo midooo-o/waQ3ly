@@ -1,0 +1,20 @@
+{
+  "max_side": 800,
+  "median_ksize": 3,
+  "bg_min_ksize": 51,
+  "bg_ksize_div": 8,
+  "otsu_floor": 45.0,
+  "min_cc_area": 15,
+  "canvas_pad": 4,
+  "binary_ink": true,
+  "smart_crop": false,
+  "darkest_channel": true,
+  "ink_floor_ref": 90.0,
+  "ink_floor_min": 15.0,
+  "ink_floor_candidate": 20,
+  "ink_floor_min_pixels": 50,
+  "ink_floor_percentile": 90,
+  "ink_floor_min_level": 35,
+  "input_height": 128,
+  "input_width": 256
+}

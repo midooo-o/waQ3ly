@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same values as ui/theme/Color.kt (Paper, Ink). -->
+    <color name="paper">#FFF1F4F2</color>
+    <color name="ink">#FF14213D</color>
+</resources>
