@@ -1,0 +1,25 @@
+# Android / Gradle / IDE
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.jks
+*.keystore
+
+# OS / tools
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+
+# Real people's signatures (CEDAR / BHSig260): not redistributed. See README, "Data not included".
+models/*/golden/
+models/*/golden.zip
+app/src/androidTest/assets/golden/
+app/src/test/resources/parity/ref*
+app/src/test/resources/parity/query_*

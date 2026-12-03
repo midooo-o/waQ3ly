@@ -1,0 +1,41 @@
+{
+  "threshold": 0.5774,
+  "similarity_k": 15.499,
+  "score_lambda": 0.25,
+  "queries": {
+    "query_genuine": {
+      "d_centroid": 0.44292,
+      "score": 0.29549,
+      "d_each": [
+        0.5191,
+        0.50952,
+        0.62252
+      ],
+      "similarity": 98.75,
+      "accepted": true
+    },
+    "query_forged": {
+      "d_centroid": 0.97401,
+      "score": 0.82658,
+      "d_each": [
+        1.00884,
+        0.97723,
+        1.03177
+      ],
+      "similarity": 2.059,
+      "accepted": false
+    },
+    "query_other_writer": {
+      "d_centroid": 1.32269,
+      "score": 1.17526,
+      "d_each": [
+        1.32052,
+        1.35716,
+        1.30706
+      ],
+      "similarity": 0.009,
+      "accepted": false
+    }
+  },
+  "spread": 0.58971
+}
